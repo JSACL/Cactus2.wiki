@@ -2,27 +2,35 @@
 Model is a layer containing model of real objects. It includes players, grounds, houses and weapons.
 
 ## Interface
-* [`ITransitory`](#Transitory)
-* [`IEntity`](#Entity)
-* [`IAnimal`](#Animal)
-  * [`IHumanoid`](#Humanoid)
-    * [`IPlayer`](#Player)
-* [`IGround`](#Ground)
+* [`ITransitory`](#ITransitory)
+* [`IEntity`](#IEntity)
+* [`IAnimal`](#IAnimal)
+  * [`IHumanoid`](#IHumanoid)
+    * [`IPlayer`](#IPlayer)
+* [`IGround`](#IGround)
+* [`IReferee`](#IReferee)
+* [`IScene`](#IScene)
 
-### Transitory
+### ITransitory
 時間上物体。
 
-### Entity
+### IEntity
 時空間上物体。
 
-### Animal
+### IAnimal
 動物。
 
-### Humanoid
-有、足・顔之動物。
+### IHumanoid
+足・顔を有つ動物。
 
-### Player
-有、足・顔・目之動物。
+### IPlayer
+足・顔・目を有つ動物。
 
-### Ground
+### IGround
 地面。
+
+### IReferee
+審判。各権限に基づいて、命令の是非を告げます。
+
+### IScene
+世界。他のオブジェクトによって参照されないが、影響を及ぼしうるものを参照します。
