@@ -1,12 +1,11 @@
 # Document
 ## System
-### Visitor
-* [About](Visitor)
-### Object Source
-* [About](ObjectSource)
+### Tools
+* [Dynamic Dispatcher](DynamicDispatcher)
 ## Game Object
 ### Model
 * [About](Model)
+* [Referee](Referee)
 ### Presenter
 * [About](Presenter)
 ### View Model
@@ -18,3 +17,4 @@
 * [About](Component)
 * [Superintendent](Superintendent)
 # Tutorial
+* [How to Create Characters?](CharacterCreationTutorial)
